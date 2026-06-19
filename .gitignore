@@ -32,6 +32,11 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!**/.env.example
+
+# ticket monitor runtime state (secrets, sessions, snapshots)
+/monitor/state/
+/monitor/.browser-profile/
 
 # vercel
 .vercel
